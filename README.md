@@ -2,4 +2,4 @@
 
 Este repositório reúne meus estudos de **Algoritmos e Estruturas de Dados**, desenvolvidos a partir do livro *Entendendo Algoritmos*, de Aditya Y. Bhargava, e dos conteúdos da plataforma **Neps Academy**.
 
-Os códigos são implementados em duas linguagens: **C++** e **Python**, com o objetivo de praticar, aprofundar e consolidar os conhecimentos adquiridos ao longo dos estudos.
+Os códigos são implementados em duas linguagens: **C++** e **Python**, com o objetivo de praticar, aprofundar e consolidar os conhecimentos adquiridos ao longo dos estudos. Além disso, o repositório conta com resumos dos conteúdos estudados, com a intenção de compartilhar conhecimento e ajudar pessoas que não têm condições de adquirir o livro ou pagar pela assinatura da plataforma.

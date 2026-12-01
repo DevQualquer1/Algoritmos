@@ -80,5 +80,5 @@ Logo, **log<sub>2</sub>(256) = 8**, e o número máximo estimado de etapas seria
 
 ## Confira as implementações deste algoritmo:
 
-- [Código em C++](Livro_Entendendo_Algoritmos/01_Introdução_a_Algoritmos/01_Pesquisa_Binaria/C++/pesquisa_binaria.cpp)
-- [Código em Python](Livro_Entendendo_Algoritmos/01_Introdução_a_Algoritmos/01_Pesquisa_Binaria/Python/pesquisa_binária.py)
+- [Código em C++](./C++/pesquisa_binaria.cpp)
+- [Código em Python](./Python/pesquisa_binária.py)
