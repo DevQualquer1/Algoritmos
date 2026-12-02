@@ -70,31 +70,35 @@ A Notação Big O é escrita da seguinte forma: **O(n)**, em que:
 - **O(n²)**. Exemplo: um algoritmo lento de ordenação, como a ordenação por seleção (explicada no Capítulo 2).
 - **O(n!)**. Exemplo: um algoritmo bastante lento, como o do caixeiro-viajante (explicado a seguir!).
 
-## Exercícios — Página 36
+## Exercícios
 
-### Forneça o tempo de execução para cada um dos casos a seguir em termos da notação Big O.
+**Referência:** *Entendendo Algoritmos*, de Aditya Y. Bhargava, capítulo 1, página 36.
 
-**1º** Você tem um nome e deseja encontrar o número de telefone para esse nome em uma agenda telefônica.
+**Análise do tempo de execução**
 
-Como já temos o nome, podemos procurar usando o tempo de execução logarítmico **O(log n)**.
+Determine o tempo de execução, utilizando a notação Big O, para cada uma das situações a seguir:
+
+**a)** Você possui o nome de uma pessoa e deseja descobrir seu número de telefone em uma agenda telefônica.
+
+Como já temos o nome da pessoa, podemos utilizar a pesquisa binária para encontrá-lo, considerando que a agenda está organizada alfabeticamente. Portanto, o tempo de execução é logarítmico **O(log n)**.
 
 #### Resposta: **O(log n)**
 
-**2º** Você tem um número de telefone e deseja encontrar o dono dele em uma agenda telefônica. (Dica: deve procurar pela agenda inteira!)
+**b)** Você possui o número de telefone de uma pessoa e deseja descobrir a quem ele pertence em uma agenda telefônica.
 
-Como só temos o número, devemos percorrer a agenda de um em um, verificando cada número. O nome desse tempo de execução é linear: **O(n)**.
-
-#### Resposta: **O(n)**
-
-**3º** Você quer ler o número de cada pessoa da agenda telefônica.
-
-Como queremos ler todos os números, o tempo de execução é linear **O(n)**, pois iremos percorrer todos os registros.
+Como temos apenas o número de telefone, precisamos percorrer a agenda e verificar os registros até encontrar o número correspondente. Esse tipo de busca possui tempo de execução linear **O(n)**.
 
 #### Resposta: **O(n)**
 
-**4º** Você quer ler os números apenas dos nomes que começam com *A*. (Isso é complicado! Esse algoritmo envolve conceitos que são abordados mais profundamente no Capítulo 4.)
+**c)** Você deseja consultar o número de telefone de todas as pessoas cadastradas na agenda.
 
-Nesse caso, precisamos considerar como a agenda está organizada e como os nomes são encontrados. Se for necessário percorrer toda a agenda para encontrar os nomes que começam com A, o tempo de execução será linear.
+Como precisamos ler todos os registros, será necessário percorrer a agenda inteira. Portanto, o tempo de execução é linear **O(n)**.
+
+#### Resposta: **O(n)**
+
+**d)** Você deseja consultar os números de telefone somente das pessoas cujos nomes começam com a letra A.
+
+Nesse caso, precisamos considerar como a agenda está organizada e como os registros são encontrados. Se for necessário percorrer toda a agenda para localizar as pessoas cujos nomes começam com A, o tempo de execução será linear **O(n)**.
 
 #### Resposta: **O(n)**
 
