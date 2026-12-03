@@ -208,7 +208,7 @@ Algoritmos de ordenação são muito úteis. Com eles, podemos ordenar:
 
 **Atenção: por que O(n²) se a lista diminui a cada repetição?**
 
-Mesmo que a quantidade de elementos diminua a cada repetição, ainda precisamos percorrer boa parte da lista. Por exemplo, imagine uma lista com 5 elementos:
+Mesmo que a quantidade de elementos diminua a cada repetição, ainda precisamos percorrer os elementos restantes da lista para encontrar o menor. Por exemplo, imagine uma lista com 5 elementos:
 
 - Na primeira repetição, verificamos 5 elementos;
 - Na segunda, verificamos 4 elementos;
@@ -220,15 +220,29 @@ Somando todas as verificações, temos:
 
 **5 + 4 + 3 + 2 + 1 = 15 verificações.**
 
-Para uma lista com tamanho n, essa quantidade pode ser representada por:
+Essa soma segue uma sequência numérica chamada **Progressão Aritmética (PA)**. Uma PA é uma sequência de números em que a diferença entre dois termos consecutivos é sempre a mesma. No nosso exemplo, essa diferença é -1, pois a cada repetição temos uma verificação a menos.
 
-**n + (n - 1) + (n - 2) + ... + 1**
+Para calcular a soma dos termos de uma PA, utilizamos a seguinte fórmula:
 
-Essa soma resulta em:
+**S = n × (a₁ + aₙ) / 2**
 
-**n × (n + 1) / 2**
+Onde:
+- **S:** soma de todos os termos;
+- **n:** quantidade de termos da sequência;
+- **a₁:** primeiro termo da sequência;
+- **aₙ:** último termo da sequência.
 
-Quando analisamos a notação Big O, consideramos principalmente o termo que cresce mais rapidamente. Por isso, desconsideramos as constantes e os termos de menor crescimento, chegando a **O(n²)**.
+Aplicando ao nosso exemplo:
+
+**S = 5 × (5 + 1) / 2**
+
+**S = 5 × 6 / 2 = 15 verificações.**
+
+Como a sequência da ordenação por seleção sempre começa em `n` e termina em `1`, podemos simplificar a fórmula para:
+
+**S = n × (n + 1) / 2**
+
+Quando analisamos a notação Big O, consideramos principalmente o termo que cresce mais rapidamente. Por isso, desconsideramos as constantes e os termos de menor crescimento. Assim, chegamos a **O(n²)**.
 
 ## Confira as implementações deste algoritmo de ordenação:
 
